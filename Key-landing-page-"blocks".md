@@ -14,3 +14,5 @@ Few bullet points on the tech behind the project -- wio terminal, edge impulse, 
 * Building Management
 * Food Supply Chain Management
 * AI Learning Kit
+
+# TBC
